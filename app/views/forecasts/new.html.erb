@@ -1,0 +1,4 @@
+<%= form_for @forecast do |f| %>
+  <%= f.text_field :address, required: true, placeholder: "Enter an address" %>
+  <%= f.submit "Check Weather" %>
+<%= end %>
