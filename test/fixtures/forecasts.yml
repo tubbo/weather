@@ -1,7 +1,5 @@
-# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
-
-one:
-  address: MyString
-
-two:
-  address: MyString
+linc:
+  address: 'One Lincoln Financial Field Way, Philadelphia, PA 19148'
+  latitude: 39.900859
+  longitude: -75.167204
+  zip_code: 19148

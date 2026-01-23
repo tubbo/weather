@@ -1,0 +1,163 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://api.openweathermap.org/data/2.5/weather?appid=dummy&lat=39.900859&lon=-75.167204&units=fahrenheit
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/json; charset=utf-8
+      Content-Type:
+      - application/json
+      User-Agent:
+      - OpenWeather Ruby Client/0.6.0
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      date:
+      - Fri, 23 Jan 2026 19:52:08 GMT
+      content-type:
+      - application/json; charset=utf-8
+      content-length:
+      - '548'
+      connection:
+      - keep-alive
+      x-cache-key:
+      - "/data/2.5/weather?lat=39.9&lon=-75.17&units=fahrenheit"
+      access-control-allow-origin:
+      - "*"
+      access-control-allow-credentials:
+      - 'true'
+      access-control-allow-methods:
+      - GET, POST
+    body:
+      encoding: UTF-8
+      string: '{"coord":{"lon":-75.1672,"lat":39.9009},"weather":[{"id":500,"main":"Rain","description":"light
+        rain","icon":"10d"}],"base":"stations","main":{"temp":275.94,"feels_like":273.69,"temp_min":274.94,"temp_max":276.74,"pressure":1023,"humidity":39,"sea_level":1023,"grnd_level":1018},"visibility":10000,"wind":{"speed":2.24,"deg":310,"gust":5.36},"rain":{"1h":0.49},"clouds":{"all":100},"dt":1769197828,"sys":{"type":2,"id":2037403,"country":"US","sunrise":1769170567,"sunset":1769206116},"timezone":-18000,"id":4503217,"name":"National
+        Park","cod":200}'
+  recorded_at: Fri, 23 Jan 2026 19:52:06 GMT
+- request:
+    method: get
+    uri: https://api.openweathermap.org/data/2.5/weather?appid=dummy&lat=39.900859&lon=-75.167204&units=fahrenheit
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/json; charset=utf-8
+      Content-Type:
+      - application/json
+      User-Agent:
+      - OpenWeather Ruby Client/0.6.0
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      date:
+      - Fri, 23 Jan 2026 19:52:08 GMT
+      content-type:
+      - application/json; charset=utf-8
+      content-length:
+      - '548'
+      connection:
+      - keep-alive
+      x-cache-key:
+      - "/data/2.5/weather?lat=39.9&lon=-75.17&units=fahrenheit"
+      access-control-allow-origin:
+      - "*"
+      access-control-allow-credentials:
+      - 'true'
+      access-control-allow-methods:
+      - GET, POST
+    body:
+      encoding: UTF-8
+      string: '{"coord":{"lon":-75.1672,"lat":39.9009},"weather":[{"id":500,"main":"Rain","description":"light
+        rain","icon":"10d"}],"base":"stations","main":{"temp":275.94,"feels_like":273.69,"temp_min":274.94,"temp_max":276.74,"pressure":1023,"humidity":39,"sea_level":1023,"grnd_level":1018},"visibility":10000,"wind":{"speed":2.24,"deg":310,"gust":5.36},"rain":{"1h":0.49},"clouds":{"all":100},"dt":1769197828,"sys":{"type":2,"id":2037403,"country":"US","sunrise":1769170567,"sunset":1769206116},"timezone":-18000,"id":4503217,"name":"National
+        Park","cod":200}'
+  recorded_at: Fri, 23 Jan 2026 19:52:06 GMT
+- request:
+    method: get
+    uri: https://api.openweathermap.org/data/2.5/weather?appid=dummy&lat=39.900859&lon=-75.167204&units=fahrenheit
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/json; charset=utf-8
+      Content-Type:
+      - application/json
+      User-Agent:
+      - OpenWeather Ruby Client/0.6.0
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      date:
+      - Fri, 23 Jan 2026 19:52:08 GMT
+      content-type:
+      - application/json; charset=utf-8
+      content-length:
+      - '548'
+      connection:
+      - keep-alive
+      x-cache-key:
+      - "/data/2.5/weather?lat=39.9&lon=-75.17&units=fahrenheit"
+      access-control-allow-origin:
+      - "*"
+      access-control-allow-credentials:
+      - 'true'
+      access-control-allow-methods:
+      - GET, POST
+    body:
+      encoding: UTF-8
+      string: '{"coord":{"lon":-75.1672,"lat":39.9009},"weather":[{"id":500,"main":"Rain","description":"light
+        rain","icon":"10d"}],"base":"stations","main":{"temp":275.94,"feels_like":273.69,"temp_min":274.94,"temp_max":276.74,"pressure":1023,"humidity":39,"sea_level":1023,"grnd_level":1018},"visibility":10000,"wind":{"speed":2.24,"deg":310,"gust":5.36},"rain":{"1h":0.49},"clouds":{"all":100},"dt":1769197828,"sys":{"type":2,"id":2037403,"country":"US","sunrise":1769170567,"sunset":1769206116},"timezone":-18000,"id":4503217,"name":"National
+        Park","cod":200}'
+  recorded_at: Fri, 23 Jan 2026 19:52:06 GMT
+- request:
+    method: get
+    uri: https://api.openweathermap.org/data/2.5/weather?appid=dummy&lat=39.900859&lon=-75.167204&units=fahrenheit
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/json; charset=utf-8
+      Content-Type:
+      - application/json
+      User-Agent:
+      - OpenWeather Ruby Client/0.6.0
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      date:
+      - Fri, 23 Jan 2026 19:52:08 GMT
+      content-type:
+      - application/json; charset=utf-8
+      content-length:
+      - '548'
+      connection:
+      - keep-alive
+      x-cache-key:
+      - "/data/2.5/weather?lat=39.9&lon=-75.17&units=fahrenheit"
+      access-control-allow-origin:
+      - "*"
+      access-control-allow-credentials:
+      - 'true'
+      access-control-allow-methods:
+      - GET, POST
+    body:
+      encoding: UTF-8
+      string: '{"coord":{"lon":-75.1672,"lat":39.9009},"weather":[{"id":500,"main":"Rain","description":"light
+        rain","icon":"10d"}],"base":"stations","main":{"temp":275.94,"feels_like":273.69,"temp_min":274.94,"temp_max":276.74,"pressure":1023,"humidity":39,"sea_level":1023,"grnd_level":1018},"visibility":10000,"wind":{"speed":2.24,"deg":310,"gust":5.36},"rain":{"1h":0.49},"clouds":{"all":100},"dt":1769197828,"sys":{"type":2,"id":2037403,"country":"US","sunrise":1769170567,"sunset":1769206116},"timezone":-18000,"id":4503217,"name":"National
+        Park","cod":200}'
+  recorded_at: Fri, 23 Jan 2026 19:52:06 GMT
+recorded_with: VCR 6.4.0

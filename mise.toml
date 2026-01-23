@@ -1,2 +1,3 @@
 [tools]
+chromedriver = "144.0.7559.96"
 ruby = "3.4.7"

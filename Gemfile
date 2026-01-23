@@ -70,3 +70,5 @@ gem "open-weather-ruby-client", "~> 0.6.0"
 gem "openssl", "~> 3.3.1"
 
 gem "geocoder", "~> 1.8"
+
+gem "vcr", "~> 6.4", group: :test

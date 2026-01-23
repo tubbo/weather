@@ -10,6 +10,22 @@ class Forecast < ApplicationRecord
   end
   after_validation :geocode
 
+  def temperature
+    current.main.temp_f
+  end
+
+  def feels_like
+    current.main.feels_like_f
+  end
+
+  def high
+    current.main.temp_max_f
+  end
+
+  def low
+    current.main.temp_min_f
+  end
+
   def current
     Rails.cache.fetch zip_code, expires_in: 30.minutes do
       weather.current_weather(lat: latitude, lon: longitude, units: :fahrenheit)
