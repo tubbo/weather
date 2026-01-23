@@ -16,9 +16,9 @@ class ForecastTest < ActiveSupport::TestCase
     VCR.use_cassette :lookup_weather do
       forecast = forecasts(:linc)
 
-      assert_equal 37.47, forecast.temperature
-      assert_equal 29.41, forecast.feels_like
-      assert_equal 39.16, forecast.high
+      assert_equal 37.02, forecast.temperature
+      assert_equal 33.87, forecast.feels_like
+      assert_equal 38.52, forecast.high
       assert_equal 35.22, forecast.low
     end
   end
