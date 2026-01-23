@@ -1,9 +1,7 @@
 class Forecast < ApplicationRecord
   validates :address, presence: true
 
-  geocoded_by :address do |forecast,location|
-    forecast.zip_code = location.postal_code
-  end
+  geocoded_by :address, postal_code: :zip_code
   after_validation :geocode
 
   def current

@@ -5,8 +5,11 @@
       Enter your address below to see the weather in your area.
     </p>
   </hgroup>
-  <%= form_for @forecast do |f| %>
-    <%= f.text_field :address, required: true, placeholder: "Enter an address" %>
-    <%= f.submit "Check Weather" %>
-  <%= end %>
+  <%= form_with model: @forecast do |form| %>
+    <%= form.label :address do %>
+      Address:
+      <%= form.text_field :address, placeholder: 'Anytown, USA', required: true %>
+    <% end %>
+    <%= form.submit 'Check Forecast' %>
+  <% end %>
 </main>
