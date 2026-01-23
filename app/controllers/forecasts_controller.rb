@@ -6,7 +6,7 @@ class ForecastsController < ApplicationController
   def create
     @forecast = Forecast.create(forecast_params)
 
-    respond_with @forecast
+    redirect_to @forecast
   end
 
   def show
