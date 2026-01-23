@@ -221,6 +221,7 @@ GEM
       faraday (>= 2.0.1)
       faraday-multipart
       hashie
+    openssl (3.3.2)
     ostruct (0.6.3)
     parallel (1.27.0)
     parser (3.3.10.1)
@@ -416,6 +417,7 @@ DEPENDENCIES
   jbuilder
   kamal
   open-weather-ruby-client (~> 0.6.0)
+  openssl (~> 3.3.1)
   propshaft
   puma (>= 5.0)
   rails (~> 8.1.2)
