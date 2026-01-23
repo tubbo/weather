@@ -1,0 +1,21 @@
+<main>
+  <hgroup>
+    <h1>Forecast for <%= @forecast.zip_code %></h1>
+    <p><%= @forecast.address %></p>
+  </hgroup>
+  <article>
+    <header>
+      <h2><%= degrees @forecast.current.main.temp %></h2>
+      <p>
+        <strong>Feels Like:</strong>
+        <%= degrees @forecast.current.main.feels_like %>
+      </p>
+    </header>
+    <main>
+      <dl>
+        <dt>High:</dt><dd><%= degrees @forecast.current.main.temp_max %></dd>
+        <dt>Low:</dt><dd><%= degrees @forecast.current.main.temp_min %></dd>
+      </dl>
+    </main>
+  </article>
+</main>

@@ -1,4 +1,12 @@
-<%= form_for @forecast do |f| %>
-  <%= f.text_field :address, required: true, placeholder: "Enter an address" %>
-  <%= f.submit "Check Weather" %>
-<%= end %>
+<main>
+  <hgroup>
+    <h1>Get The Weather</h1>
+    <p>
+      Enter your address below to see the weather in your area.
+    </p>
+  </hgroup>
+  <%= form_for @forecast do |f| %>
+    <%= f.text_field :address, required: true, placeholder: "Enter an address" %>
+    <%= f.submit "Check Weather" %>
+  <%= end %>
+</main>
