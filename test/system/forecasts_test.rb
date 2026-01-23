@@ -11,7 +11,7 @@ class ForecastsTest < ApplicationSystemTestCase
 
       assert_selector "h1", text: "Get The Weather"
 
-      fill_in "Address:", with: @address 
+      fill_in "Address:", with: @address
       click_on "Check Forecast"
 
       assert_selector "h1", text: "Forecast for 19147"

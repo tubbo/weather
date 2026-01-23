@@ -9,6 +9,6 @@ class CreateForecasts < ActiveRecord::Migration[8.1]
       t.timestamps
     end
 
-    add_index :forecasts, [:latitude, :longitude]
+    add_index :forecasts, [ :latitude, :longitude ]
   end
 end
