@@ -5,16 +5,16 @@
   </hgroup>
   <article>
     <header>
-      <h2><%= degrees @forecast.current.main.temp %></h2>
+      <h2><%= degrees @forecast.current.main.temp_f %></h2>
       <p>
         <strong>Feels Like:</strong>
-        <%= degrees @forecast.current.main.feels_like %>
+        <%= degrees @forecast.current.main.feels_like_f %>
       </p>
     </header>
     <main>
       <dl>
-        <dt>High:</dt><dd><%= degrees @forecast.current.main.temp_max %></dd>
-        <dt>Low:</dt><dd><%= degrees @forecast.current.main.temp_min %></dd>
+        <dt><strong>High:</strong></dt><dd><%= degrees @forecast.current.main.temp_max_f %></dd>
+        <dt><strong>Low:</strong></dt><dd><%= degrees @forecast.current.main.temp_min_f %></dd>
       </dl>
     </main>
   </article>
