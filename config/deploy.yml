@@ -2,12 +2,12 @@
 service: weather
 
 # Name of the container image (use your-user/app-name on external registries).
-image: weather
+image: ghcr.io/tubbo/weather
 
 # Deploy to these servers.
 servers:
   web:
-    - 192.168.0.1
+    - rails-weather.exe.xyz
   # job:
   #   hosts:
   #     - 192.168.0.1
@@ -91,8 +91,8 @@ builder:
   #   - RAILS_MASTER_KEY
 
 # Use a different ssh user than root
-# ssh:
-#   user: app
+ssh:
+  user: tubbo
 
 # Use accessory services (secrets come from .kamal/secrets).
 # accessories:
