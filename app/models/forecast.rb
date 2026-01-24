@@ -26,8 +26,12 @@ class Forecast < ApplicationRecord
     current.main.temp_min_f
   end
 
+  def cached?
+    Rails.cache.exist?(zip_code)
+  end
+
   def current
-    @current ||= Rails.cache.fetch zip_code, expires_in: 30.minutes do
+    @current ||= Rails.cache.fetch(zip_code, expires_in: 30.minutes) do
       weather.current_weather(lat: latitude, lon: longitude, units: :fahrenheit)
     end
   end

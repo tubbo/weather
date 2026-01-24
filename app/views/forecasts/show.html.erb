@@ -2,20 +2,25 @@
   <hgroup>
     <h1>Forecast for <%= @forecast.zip_code %></h1>
     <p><%= @forecast.address %></p>
+    <% if @forecast.cached? %>
+      <small><strong>Cached!</strong></small>
+    <% end %>
   </hgroup>
-  <article>
-    <header>
-      <h2><%= degrees @forecast.temperature %></h2>
-      <p>
-        <strong>Feels Like:</strong>
-        <%= degrees @forecast.feels_like %>
-      </p>
-    </header>
-    <main>
-      <dl>
-        <dt><strong>High:</strong></dt><dd><%= degrees @forecast.high %></dd>
-        <dt><strong>Low:</strong></dt><dd><%= degrees @forecast.low %></dd>
-      </dl>
-    </main>
-  </article>
+  <% cache @forecast do %>
+    <article>
+      <header>
+        <h2><%= degrees @forecast.temperature %></h2>
+        <p>
+          <strong>Feels Like:</strong>
+          <%= degrees @forecast.feels_like %>
+        </p>
+      </header>
+      <main>
+        <dl>
+          <dt><strong>High:</strong></dt><dd><%= degrees @forecast.high %></dd>
+          <dt><strong>Low:</strong></dt><dd><%= degrees @forecast.low %></dd>
+        </dl>
+      </main>
+    </article>
+  <% end %>
 </main>
